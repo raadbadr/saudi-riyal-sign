@@ -23,6 +23,6 @@ Or copy `skills/saudi-riyal-sign/` into your agent's skills folder (for Claude C
 العشر، والحرف الصحيح، وموضع الرمز في العربية والإنجليزية، وإظهاره في التطبيقات والمواقع والعروض والمستندات، وتحويل أسعار
 المتاجر، وفحص المشروع قبل النشر. غير رسمية، ولا تحمل صورة الرمز ولا خطه.
 
-Built from the practice of a small game studio whose seven games show prices in riyals. By Raad Badr.
+By Eng.Raad Badr.
 
 License: MIT.
